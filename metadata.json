@@ -1,0 +1,6 @@
+{
+  "name": "R.T. Engineering",
+  "description": "Job Work & Challan Management app with AI photo-first inward challan extraction, outward dispatch tracking, item lookup, and company ledger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

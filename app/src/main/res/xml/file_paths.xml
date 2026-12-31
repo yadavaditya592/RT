@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="shared_exports" path="exports/" />
+    <cache-path name="captured_photos" path="camera_photos/" />
+    <files-path name="challan_photos" path="challan_photos/" />
+</paths>

@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">R.T. Engineering</string>
+    <string name="company_title">R. T. ENGINEERING</string>
+    <string name="dashboard_title">R. T. ENGINEERING — Dashboard</string>
+    <string name="dashboard_subtitle">Job Work &amp; Challan Management</string>
+    <string name="inward_title">Inward Challans</string>
+    <string name="inward_subtitle">Manage incoming raw material &amp; offline photo references</string>
+    <string name="outward_title">Outward Dispatch</string>
+    <string name="outward_subtitle">Per-company auto challan numbering starting at #1</string>
+    <string name="history_title">Company History (Ledger)</string>
+    <string name="history_subtitle">Inward vs Outward totals, Item Lookup &amp; CSV export</string>
+    <string name="tab_dashboard">Dashboard</string>
+    <string name="tab_inward">Inward</string>
+    <string name="tab_outward">Outward</string>
+    <string name="tab_history">Company History</string>
+    <string name="tab_reset">Settings</string>
+    <string name="action_add_inward">+ Inward Challan</string>
+    <string name="action_outward_dispatch">Outward Dispatch</string>
+    <string name="ai_notice_title">AI extraction requires Firebase</string>
+    <string name="ai_notice_body">Firebase setup was declined, so photo auto-extraction uses a clearly labeled sample preview. You can still review, edit, and save every challan offline.</string>
+    <string name="export_csv">Export CSV</string>
+    <string name="item_lookup_title">Item / Maal Number Lookup &amp; Summary</string>
+    <string name="item_lookup_subtitle">Type part number like 7901 to see combined total inward, outward &amp; balance across batches</string>
+    <string name="item_lookup_hint">Search item / part number (e.g., 7901, 7902, Hub)</string>
+    <string name="item_lookup_tip">Tip: Type 7901 above to aggregate both sample inward batches (10 + 10 = 20 Total Inward).</string>
+</resources>
